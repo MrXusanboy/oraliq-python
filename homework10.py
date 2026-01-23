@@ -1,127 +1,105 @@
-# Task 1: List yaratish va elementlar bilan ishlash
-# numbers = [10, 20, 30, 40, 50]
-# numbers[0] = 100
-# numbers.append(60)
-# print(len(numbers))
+# sonlar = [10, 20, 30, 40, 50]
+# sonlar[0] = 99
+# sonlar.append(60)
+# print(len(sonlar))
 
-# Task 2: Listdagi elementlarni qo'shish va tahrirlash
-# fruits = ['apple', 'banana', 'cherry']
-# fruits.append('orange')
-# fruits.append('kiwi')
-# fruits[1]='mango'
-# fruits.sort()
-# print(fruits)
+# mevalar = ["olma", "banan", "gilos"]
+# mevalar.append("apelsin")
+# mevalar.append("kivi")
+# mevalar[1] = "mango"
+# mevalar.sort()
+# print(mevalar)
 
-# Task 3: Listning indekslari bilan ishlash
-# students = ['Ali', 'Olim', 'Zarina', 'Jasur', 'Sabina']
-# students.index('Zarina')
-# print(students[0], students[-1])
+# talabalar = ["Ali", "Olim", "Zarina", "Jasur", "Sabina"]
+# print(talabalar[0], talabalar[-1])
 
-# Task 4: Tuple yaratish va tahlil qilish
-# my_tuple = (5, 10, 15, 20, 25)
-# print(my_tuple[2])
-# print(len(my_tuple))
+# t = (5, 10, 15, 20, 25)
+# print(t[2])
+# print(len(t))
 
-# Task 5: Tuple va list orasidagi farqlar
-# my_tuple = (1, 2, 3)
-# my_list = [1, 2, 3]
-# my_list.append(4)
+# t = (1, 2, 3)
+# l = [1, 2, 3]
+# l.append(4)
+# print(l)
 
-# Task 6: List va tuple orasida konvertatsiya qilish
-# colors = ('red', 'green', 'blue')
-# color_list = list(colors)
-# color_list.append('yellow')
-# colors = tuple(color_list)
-# print(colors)
+# ranglar = ("qizil", "yashil", "kok")
+# r = list(ranglar)
+# r.append("sariq")
+# ranglar = tuple(r)
+# print(ranglar)
 
-# Task 7: Elementlarni qo'shish va teskari qilish
-# numbers = [5, 10, 15, 20, 25]
-# numbers.append(30)
-# numbers.reverse()
-# print(numbers)
-# my_tuple = (10, 20, 30, 40)
-# my_list = list(my_tuple)
-# my_list.reverse()
-# my_tuple = tuple(my_list)
-# print(my_tuple)
+# sonlar = [5, 10, 15, 20, 25]
+# sonlar.append(30)
+# sonlar.reverse()
+# print(sonlar)
 
-# Task 8: List va tupledagi umumiy amal
-# num_list = [10, 20, 30, 40]
-# num_tuple = (50, 60, 70, 80)
-# num_list += num_tuple
-# print(min(num_list))
-# print(max(num_list))
+# t = (10, 20, 30, 40)
+# l = list(t)
+# l.reverse()
+# t = tuple(l)
+# print(t)
 
-# Task 9: Tuple ichida tuple bilan ishlash
-# nested_tuple = (1, 2, (3, 4, 5), 6, 7)
-# print(nested_tuple[2])
-# for i in nested_tuple:
-# 	print(i)
+# royxat = [10, 20, 30, 40]
+# t = (50, 60, 70, 80)
+# royxat += t
+# print(min(royxat))
+# print(max(royxat))
 
-# Task 10: Listdagi sonlarni ko'paytirish
-# numbers = [2, 4, 6, 8, 10]
-# new_numbers = []
-# for i in numbers:
-# 	new_numbers.append(i*2)
-# print(new_numbers)
+# t = (1, 2, (3, 4, 5), 6, 7)
+# print(t[2])
+# for x in t:
+#     print(x)
 
-# Task 11: Listdan elementni olib tashlash
-# my_list = ['apple', 'banana', 'cherry', 'date', 'fig']
-# my_list.remove('cherry')
-# del my_list[-1]
-# print(my_list)
+# sonlar = [2, 4, 6, 8, 10]
+# yangi = []
+# for x in sonlar:
+#     yangi.append(x * 2)
+# print(yangi)
 
-# Task 12: Listda elementlarni tartiblash
-# ages = [34, 23, 45, 27, 56, 18]
-# ages.sort()
-# ages.reverse()
-# print(ages)
+# mevalar = ["olma", "banan", "gilos", "xurmo", "anjir"]
+# mevalar.remove("gilos")
+# del mevalar[-1]
+# print(mevalar)
 
-# Task 13: Listdagi takroriy elementlarni olib tashlash
-# numbers = [1, 2, 2, 3, 4, 4, 5, 6, 6, 7]
-# new_numbers = list(set(numbers))
-# print(new_numbers)
+# yoshlar = [34, 23, 45, 27, 56, 18]
+# yoshlar.sort()
+# yoshlar.reverse()
+# print(yoshlar)
 
-# Task 14: Tuple'dagi eng katta va eng kichik qiymatlarni topish
-# numbers = (10, 50, 25, 5, 100, 75)
-# print(min(numbers))
-# print(max(numbers))
+# sonlar = [1, 2, 2, 3, 4, 4, 5, 6, 6, 7]
+# yangi = list(set(sonlar))
+# print(yangi)
 
-# Task 15: List elementlarini juftliklarga bo'lish
-# my_list = [10, 20, 30, 40, 50, 60]
-# new_list = [tuple(my_list[0:2]), tuple(my_list[2:4]), tuple(my_list[4:6])]
-# print(new_list)
+# t = (10, 50, 25, 5, 100, 75)
+# print(min(t))
+# print(max(t))
 
-# Task 16: Tuple'ni slicing (kesish) orqali ishlatish
-# alphabet = ('a', 'b', 'c', 'd', 'e', 'f', 'g')
-# alphabet = list(alphabet)
-# alphabet1 = alphabet[0:3]
-# alphabet2 = alphabet[4:7]
-# new_alphaber = tuple(alphabet1)
-# new_alphabet = tuple(alphabet2)
-# print(new_alphaber)
-# print(new_alphabet)
+# l = [10, 20, 30, 40, 50, 60]
+# yangi = [tuple(l[0:2]), tuple(l[2:4]), tuple(l[4:6])]
+# print(yangi)
 
-# Task 17: Listni for sikli orqali chiqarish
-# names = ['Ali', 'Olim', 'Zarina', 'Jasur']
-# for i in names:
-# 	print(f'{i} - talaba')
+# harflar = ("a", "b", "c", "d", "e", "f", "g")
+# l = list(harflar)
+# t1 = tuple(l[0:3])
+# t2 = tuple(l[4:7])
+# print(t1)
+# print(t2)
 
-# Task 18: Tuple'ni for sikli orqali chiqarish
-# temperatures = (22, 25, 28, 30, 27, 23)
-# print(temperatures)
+# ismlar = ["Ali", "Olim", "Zarina", "Jasur"]
+# for x in ismlar:
+#     print(x, "- talaba")
 
-# Task 19: Listdagi sonlarni topib yig'ish
-# my_list = [1, 5, 'banana', 10, 'apple', 20]
-# num=0
-# for i in my_list:
-# 	if isinstance(i, (int, float)):
-# 		num+=i
-# print(num)
+# haroratlar = (22, 25, 28, 30, 27, 23)
+# print(haroratlar)
 
-# Task 20: Tuple va listda elementlarni almashtirish
-# my_list = [10, 20, 30]
-# my_tuple = (40, 50, 60)
-# my_list[0] = my_tuple[0]
-# print(my_list)
+# aralash = [1, 5, "banan", 10, "olma", 20]
+# s = 0
+# for x in aralash:
+#     if isinstance(x, (int, float)):
+#         s += x
+# print(s)
 
+# l = [10, 20, 30]
+# t = (40, 50, 60)
+# l[0] = t[0]
+# print(l)
